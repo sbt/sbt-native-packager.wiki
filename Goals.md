@@ -38,6 +38,8 @@ The idea here is that we try to generate "universal" mappings, and then canonica
 
 ### Mapping to Linux systems
 
+Here, we directly create the universal layout in opt, and generate symlinks (or copies) as necessary to
+wire into the system of interest.
 ```
 /opt/<package-name>  --->  <generic root>
 /usr/bin/*script* --symlinks--> /opt/<package-name>/bin/*script*
@@ -49,10 +51,16 @@ The idea here is that we try to generate "universal" mappings, and then canonica
 
 ### Mapping to Windows Systems
 
+Pretty simple, just use the universal layout directly.
 ```
 /opt/<package-name>  --->  PROGRAM_FILES\<package-name> (or user install location)
 ```
-*TODO - What extras are neede dto install startup scripts/services?*
+Extras:
+
+* Automatically create <PACKAGE_HOME> environment variable upon install.
+* Simple way to add menu shortcuts to documentation HTML
+* Simple way to add menu shortcuts to BAT files
+* *TODO - What extras are needed to install windows services?*
 
 
 ### Mapping to MacOSX
