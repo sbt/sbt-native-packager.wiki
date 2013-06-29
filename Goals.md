@@ -14,7 +14,9 @@ The sbt-native-packager is taking the following approach towards design goals:
   - Command line utility  (sbt, giter8, etc.).  This includes launcher scripts, via BAT or BASH.
 
 
+Example:
 
+<img src="https://docs.google.com/drawings/d/1ASOPHY8UUGLDHrYYXFWqfYOuQe5sBioX8GKkeN3Yvd0/pub?w=960&amp;h=720">
 
 ## Generic layout design
 
