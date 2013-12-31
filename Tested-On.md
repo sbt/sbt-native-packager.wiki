@@ -51,3 +51,5 @@ Code located here: https://github.com/sbt/sbt-native-packager/blob/master/src/ma
 | -------------------------- |:-------------:| ------------:|---------:|------------------:|
 | SystemV init (deb)         | Ubuntu 13.10  | Ubuntu 13.10 | ?        |                   |
 | Upstart (deb)              | Ubuntu 13.10  | Ubuntu 13.10 | &#10004; |                   |
+| Upstart (deb)              | Ubuntu 13.10  | Ubuntu 12.04 | &#10004; |                   |
+| Upstart (deb)              | Ubuntu 13.10  | Ubuntu 10.04 | &#10008; | See #116          | 
