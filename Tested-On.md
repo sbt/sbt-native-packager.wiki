@@ -42,6 +42,7 @@ Code located here: https://github.com/sbt/sbt-native-packager/blob/master/src/ma
 | running bash (deb)         | Ubuntu 13.10  | Ubuntu 13.10 | &#10004; |                   |
 | running bash (zip/tgz)     | Ubuntu 12.04  | Ubuntu 12.04 | &#10004; |                   |
 | running bash (zip/tgz)     | Ubuntu 12.04  | Mac OSX 10   | &#10004; |                   |
+| running bash (rpm)         | Ubuntu 13.10  | Fedora 18    | &#10004; |                   |
 | running bat (msi)          | Windows 7     | Windows 7    | &#10004; | Limited CP length |
 | running bash (msi)         | Windows 7     | Cygwin(Win7) | &#10004; | Limited CP length |
 
