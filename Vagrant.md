@@ -11,7 +11,7 @@ This is a small collection of Vagrant VMs to test sbt-native-packager.
 * [Fedora18 x64](vagrant/fedora18/Vagrantfile)
 * [CentOS6.5 x64](vagrant/centos6.5/Vagrantfile)
 
-## TODO
+# TODO
 
 * provision java
 * provision sbt
