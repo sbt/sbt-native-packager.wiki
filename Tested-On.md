@@ -57,4 +57,4 @@ Code located here: https://github.com/sbt/sbt-native-packager/blob/master/src/ma
 | daemon user - Upstart (deb)      | Ubuntu 13.10  | Ubuntu 12.04 | &#10004; |                   |           |
 | daemon user - Upstart (deb)      | Ubuntu 13.10  | Ubuntu 10.04 | &#10008; | See #116          |           |
 | daemon user - SystemV init (deb) | Ubuntu 13.10  | Ubuntu 12.04 | ?        |                   |           |
-| SystemV init (rpm) | Ubuntu 13.10| CentOS 6.5    | &#10004;     |          |                   | @muuki88
+| SystemV init (rpm)               | Ubuntu 13.10  | CentOS 6.5   | &#10004; |                   | @muuki88    | 
