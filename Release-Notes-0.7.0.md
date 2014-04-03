@@ -1,4 +1,4 @@
-The 0.7.0 Release brings with it support for the `java_server` archetype for Debian/RedHat based operating systems.  
+The 0.7.0-RC2 Release brings with it support for the `java_server` archetype for Debian/RedHat based operating systems.  
 
 For more information, please check out [the getting started guides](http://scala-sbt.org/sbt-native-packager).
 
