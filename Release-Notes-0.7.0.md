@@ -2,8 +2,18 @@ The 0.7.0-RC2 Release brings with it support for the `java_server` archetype for
 
 For more information, please check out [the getting started guides](http://scala-sbt.org/sbt-native-packager).
 
+#### Commits and the issues they fixed since v0.6.3
+
 Issue(s) | Commit | Message
 --- | --- | ---
+ | [4391fbcbfa](https://github.com/sbt/sbt-native-packager/commit/4391fbcbfa) | <notextile>Didn't ammend the last fix</notextile>
+[232](https://github.com/sbt/sbt-native-packager/issues/232) | [cc6c2a71bc](https://github.com/sbt/sbt-native-packager/commit/cc6c2a71bc) | <notextile>FIX #211 and #232. Checking $java_args[@] for memory settings, too.</notextile>
+ | [586a4292d6](https://github.com/sbt/sbt-native-packager/commit/586a4292d6) | <notextile>Fix typos</notextile>
+[227](https://github.com/sbt/sbt-native-packager/issues/227) | [0e3a14865d](https://github.com/sbt/sbt-native-packager/commit/0e3a14865d) | <notextile>Adding documentation in universal getting started guide. FIX #227</notextile>
+[235](https://github.com/sbt/sbt-native-packager/issues/235) | [64472cb75d](https://github.com/sbt/sbt-native-packager/commit/64472cb75d) | <notextile>New setting daemonShell. Used in debian package to create user with specified sh</notextile>
+[228](https://github.com/sbt/sbt-native-packager/issues/228) | [f12c5e15fe](https://github.com/sbt/sbt-native-packager/commit/f12c5e15fe) | <notextile>Fix for RPM error &quot;Unable to open temp file&quot; #228</notextile>
+[228](https://github.com/sbt/sbt-native-packager/issues/228) | [cae884da0e](https://github.com/sbt/sbt-native-packager/commit/cae884da0e) | <notextile>Fix for RPM error &quot;Unable to open temp file&quot; #228</notextile>
+[228](https://github.com/sbt/sbt-native-packager/issues/228) | [1069af5c43](https://github.com/sbt/sbt-native-packager/commit/1069af5c43) | <notextile>Fix for RPM error &quot;Unable to open temp file&quot; #228</notextile>
  | [d76f6f34b6](https://github.com/sbt/sbt-native-packager/commit/d76f6f34b6) | <notextile>Fixing error with brpJavaRepack setting and add regression test</notextile>
  | [3b7c2438a4](https://github.com/sbt/sbt-native-packager/commit/3b7c2438a4) | <notextile>Fixing tests. rpmScriptsDirectory SettingKey was overriding the debianControlFil</notextile>
  | [2e093bdf09](https://github.com/sbt/sbt-native-packager/commit/2e093bdf09) | <notextile>Fixing wrong-variable error</notextile>
@@ -64,17 +74,20 @@ Issue(s) | Commit | Message
 
 \# | Author
 ---: | ---
-69 | <notextile>Nepomuk Seiler</notextile>
+74 | <notextile>Nepomuk Seiler</notextile>
 36 | <notextile>Josh Suereth</notextile>
-27 | <notextile>Alexey Kardapoltsev</notextile>
+29 | <notextile>Alexey Kardapoltsev</notextile>
 13 | <notextile>Alan Parkinson</notextile>
 3 | <notextile>Didier Bathily</notextile>
 3 | <notextile>Hermann Schwarting</notextile>
+3 | <notextile>Graham Rhodes</notextile>
 3 | <notextile>Ivan Frain</notextile>
+2 | <notextile>Paolo G. Giarrusso</notextile>
 2 | <notextile>tksk</notextile>
 2 | <notextile>gregj</notextile>
 1 | <notextile>Thomas Dufour</notextile>
 1 | <notextile>interestincode</notextile>
+1 | <notextile>David Rousselie</notextile>
 1 | <notextile>Muki</notextile>
 1 | <notextile>Alex Dupre</notextile>
 1 | <notextile>Valentin Churavy</notextile>
