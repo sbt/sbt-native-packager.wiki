@@ -45,6 +45,10 @@ credentials += Credentials("Bintray API Realm", "api.bintray.com", "youruser", "
 * http://www.scala-sbt.org/0.13.2/docs/Community/Bintray-For-Plugins.html
 ### Release and Publish
 
+```bash
+sbt release v0.7.2-RC1
+```
+
 ### Create Release Notes
 
 ```bash
