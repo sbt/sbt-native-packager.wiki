@@ -84,4 +84,5 @@ sbt
 > runMain BasicGithubReleeaseNotes -gh sbt/sbt-native-packger -p <previousTag> -n <releaseTag> -l /home/muki/Development/git/sbt-native-packager
 ```
 
-Copy the output and create a wiki page for this release.
+Copy the output and go to [sbt-native-packager/releases](https://github.com/sbt/sbt-native-packager/releases) and click `Draft a new release`. Type-in the tag you created via the
+`release` call and add the output for the `make-release-notes` project. 
