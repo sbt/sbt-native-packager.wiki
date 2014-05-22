@@ -1,5 +1,24 @@
 This should provide some information on how to contribute, develop and do stuff around `sbt-native-packager`.
 
+## Testing
+
+Most (all?) tests in sbt-native-packager use the `scripted` library. This will fork a new instance of sbt and load a project, running commands specified in the `test` file.
+
+For most ubuntu systems, you can run a "as much as possible" run via:
+
+    $ sbt
+    >  scripted universal/* debian/* rpm/*
+
+The "native" tests are split by operating system, and then descriptive-ish name for what the test does.   Current categories of tests:
+
+* `osx` - Tests creating dmg files
+* `windows` - Requires WiX 3.6 installation, testing creating MSIs
+* `cygwin` - Requires cygwin installed in the default location.  Tests generated BASH files in cygwin (pathing fun)
+* `debian` - Requires `dpkg`, tests constructing debian files
+* `rpm` - Requires rpmbuild, tests constructing rpm files
+* `universal` - Requires `zip`, `tar` and `xz`.  Tests generating OS-generic files, although it will use some OS native commands as these generally cause less issues than Java counterparts.
+
+You can run a specific test via the command `scripted <test-group>/<test-type>`.
 
 ## Documentation
 
