@@ -35,6 +35,14 @@ Small guid how to create a release.
 
 ### Configuring your system
 
+Add this to your global sbt configuration
+
+```scala
+credentials += Credentials("Bintray API Realm", "api.bintray.com", "youruser", "password")
+```
+
+* http://www.scala-sbt.org/0.13.2/docs/Detailed-Topics/Publishing.html
+* http://www.scala-sbt.org/0.13.2/docs/Community/Bintray-For-Plugins.html
 ### Release and Publish
 
 ### Create Release Notes
