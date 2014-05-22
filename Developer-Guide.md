@@ -61,6 +61,12 @@ Add this to your global sbt configuration
 credentials += Credentials("Bintray API Realm", "api.bintray.com", "youruser", "password")
 ```
 
+and you need the `sbt-pgp` plugin, so add this to your global `plugins.sbt`
+
+```scala
+addSbtPlugin("com.typesafe.sbt" % "sbt-pgp" % "0.8.3")
+```
+
 * http://www.scala-sbt.org/0.13.2/docs/Detailed-Topics/Publishing.html
 * http://www.scala-sbt.org/0.13.2/docs/Community/Bintray-For-Plugins.html
 ### Release and Publish
