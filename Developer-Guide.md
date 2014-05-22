@@ -31,7 +31,8 @@ sbt ghpagesPushSite
 
 ## Releasing
 
-Small guid how to create a release.
+How to release a version to [Bintray](https://bintray.com/) and create
+a release tag.
 
 ### Configuring your system
 
