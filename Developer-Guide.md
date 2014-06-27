@@ -81,7 +81,7 @@ sbt release v0.7.2-RC1
 git clone git@github.com:muuki88/make-release-notes.git
 cd make-release-notes
 sbt 
-> runMain BasicGithubReleeaseNotes -gh sbt/sbt-native-packger -p <previousTag> -n <releaseTag> -l /home/muki/Development/git/sbt-native-packager
+> runMain BasicGithubReleeaseNotes -gh sbt/sbt-native-packager -p <previousTag> -n <releaseTag> -l /home/muki/Development/git/sbt-native-packager
 ```
 
 Copy the output and go to [sbt-native-packager/releases](https://github.com/sbt/sbt-native-packager/releases) and click `Draft a new release`. Type-in the tag you created via the
