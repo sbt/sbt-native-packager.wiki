@@ -22,6 +22,8 @@ You can run a specific test via the command `scripted <test-group>/<test-type>`.
 
 ## Documentation
 
+The documentation can be found under [src/sbt-sphinx](https://github.com/sbt/sbt-native-packager/tree/master/src/sphinx).
+
 ### Build the docs
 
 First you have to install the `sphinx` and necessary dependencies
