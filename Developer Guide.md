@@ -41,9 +41,10 @@ Now start up sbt with `sbt` and start the automatic compilation with
 
 Open the `index.html` at `target/sphinx/html`.
 
-* http://loose-bits.com/2013/04/10/sphinx-bootstrap-theme-bootswatch.html
-* http://loose-bits.com/2013/09/08/sphinx-bootstrap-theme-bootstrap-3.html
-* https://pypi.python.org/pypi/sphinx-bootstrap-theme/
+* [reStructuredText documentation](http://sphinx-doc.org/rest.html)
+* [bootstrap-themes](http://loose-bits.com/2013/04/10/sphinx-bootstrap-theme-bootswatch.html)
+* [bootstrap-theme](http://loose-bits.com/2013/09/08/sphinx-bootstrap-theme-bootstrap-3.html)
+* [bootstrap installation for sphinx](https://pypi.python.org/pypi/sphinx-bootstrap-theme/)
 
 ### Publish GitHub Page
 ```bash
