@@ -8,7 +8,7 @@ Question
 
 Solution
 
-```
+```scala
 commands += Command("betterPackage") { state: State => 
    "clean" :: "set scalacOption in Compile += \"-Xdisable-assertions\"" :: 
    "universal:packageBin" :: "session clear" :: state 
