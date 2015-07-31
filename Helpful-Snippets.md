@@ -15,7 +15,7 @@ commands += Command("betterPackage") { state: State =>
 }
 ```
 
-### Deploy multiple packages for one project
+### Deploy multiple launchers for one project
 
 >  I have a single project with multiple main classes. Is it possible to create separate start scripts or packages for one project?
 
