@@ -58,24 +58,23 @@ a release tag.
 
 ### Configuring your system
 
-Add this to your global sbt configuration
+Open `sbt`
 
-```scala
-credentials += Credentials("Bintray API Realm", "api.bintray.com", "youruser", "password")
+```
+> bintrayWhoami
+None
+> bintrayChangeCredentials
 ```
 
-and you need the `sbt-pgp` plugin, so add this to your global `plugins.sbt`
+Now you have configured bintray.
 
-```scala
-addSbtPlugin("com.typesafe.sbt" % "sbt-pgp" % "0.8.3")
-```
+- [SBT release](https://github.com/sbt/sbt-release)
+- [SBT bintray](https://github.com/softprops/bintray-sbt)
 
-* http://www.scala-sbt.org/0.13.2/docs/Detailed-Topics/Publishing.html
-* http://www.scala-sbt.org/0.13.2/docs/Community/Bintray-For-Plugins.html
 ### Release and Publish
 
 ```bash
-sbt release v0.7.2-RC1
+sbt release
 ```
 
 ### Create Release Notes
