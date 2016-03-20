@@ -29,8 +29,8 @@ The documentation can be found under [src/sphinx](https://github.com/sbt/sbt-nat
 First you have to install the `sphinx` and necessary dependencies
 
 ```bash
-sudo apt-get install python-sphinx  python-pip
-sudo pip install sphinx_bootstrap_theme
+sudo apt-get install python-sphinx python-pip
+pip install sphinx_rtd_theme
 ```
 
 Now start up sbt with `sbt` and start the automatic compilation with
