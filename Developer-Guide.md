@@ -79,6 +79,10 @@ sbt release
 
 ### Create Release Notes
 
+Use https://github.com/skywinder/github-changelog-generator
+
+#### Old way
+
 ```bash
 git clone git@github.com:muuki88/make-release-notes.git
 cd make-release-notes
