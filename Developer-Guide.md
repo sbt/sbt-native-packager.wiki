@@ -71,6 +71,8 @@ Now you have configured bintray.
 - [SBT release](https://github.com/sbt/sbt-release)
 - [SBT bintray](https://github.com/softprops/bintray-sbt)
 
+Next you need the [github changelog generator](https://github.com/skywinder/github-changelog-generator) tool available in your shell. You also need a github token and access to the sbt-native-packager.
+
 ### Release and Publish
 
 ```bash
@@ -80,15 +82,3 @@ sbt release
 ### Create Release Notes
 
 Use https://github.com/skywinder/github-changelog-generator
-
-#### Old way
-
-```bash
-git clone git@github.com:muuki88/make-release-notes.git
-cd make-release-notes
-sbt 
-> runMain BasicGithubReleeaseNotes -gh sbt/sbt-native-packager -p <previousTag> -n <releaseTag> -l /home/muki/Development/git/sbt-native-packager
-```
-
-Copy the output and go to [sbt-native-packager/releases](https://github.com/sbt/sbt-native-packager/releases) and click `Draft a new release`. Type-in the tag you created via the
-`release` call and add the output for the `make-release-notes` project. 
