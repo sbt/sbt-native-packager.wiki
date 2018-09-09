@@ -129,6 +129,7 @@ The prechecks would fail without a proper git setup
 - [auto deployment github pages](https://gist.github.com/domenic/ec8b0fc8ab45f39403dd) (a lot of good inspiration!)
 - [unshallow a singlebranch git clone](https://stackoverflow.com/questions/1778088/how-to-clone-a-single-branch-in-git)
 - [travis encrypt multiple files](https://docs.travis-ci.com/user/encrypting-files/#encrypting-multiple-files)
+- [travis environment variables](https://docs.travis-ci.com/user/environment-variables/#convenience-variables)
 
 
 ### Create Release Notes
