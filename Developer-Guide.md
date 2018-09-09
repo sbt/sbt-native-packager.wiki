@@ -75,10 +75,62 @@ Next you need the [github changelog generator](https://github.com/skywinder/gith
 
 ### Release and Publish
 
+The recommended way is to release sbt-native-packager via travis. This requires two things
+
+1. Checkout the current `master` branch
+2. Create a tag with the version number you want to release, e.g.
 ```bash
-sbt release
+git tag -as "v2.0.0"
 ```
+   A release tag must always start with `v`
+
+Push and let travis do the work.
+
+#### How does this work
+
+1. The `travis.yml` contains a `release` stage that is only executed when a tag
+starting with `v` is pushed.
+2. A encrypted tar file is decrypted which contasin
+   1. A private pgp key for signing the jar
+   2. A private ssh key which is added as a [deploy key in sbt-native-packager](https://github.com/sbt/sbt-native-packager/settings/keys) to allow git push
+3. The `travis.yml` contains encrypted environment variables
+   1. `BINTRAY_USER` and `BINTRAY_PASS` for bintray access
+   2. `CHANGELOG_GITHUB_TOKEN` for github access to create the `CHANGELOG.md`
+4. The git repository clone is `unshallowed` and the remote is changed to `ssh` to be able to use the deploy key
+5. All required dependencies for the release process are installed. This includes
+   1. [github changelog generator](https://github.com/github-changelog-generator/github-changelog-generator)
+   2. `sphinx` and the `sphinx_rtd_theme` which is required to publish the github pages
+6. [sbt-dynver](https://github.com/dwijnand/sbt-dynver) takes care of the correct versioning.
+
+Note that only the unit tests are executed. This assumes that only pull requests that have passed all tests are merged into master. 
+
+#### Details explained
+
+> Why not use the pgp key to encrypt files and instead use a tar file?
+
+Future maintainers may want to keep the pgp key, but encrypt additional files. As I (@muuki88) have deleted the private pgp key, the only option to encrypt more files with pgp is to change the pgp key. IMHO the pgp key signing the package should not change constantly.
+
+> Why not use other sbt-plugins like release-early?
+
+We already had some custom sbt-release steps in place. Besides, sbt-release wasn't the issue,
+but the travis setup ;)
+
+> Why not set the environment variables in the travis interface
+
+They are pretty well hidden there. The `travis.yml` should be as self contained as possible.
+
+> Why add another release script and not a sbt-release step?
+
+The prechecks would fail without a proper git setup
+
+#### Resources
+
+- [sbt-release issue with git](https://github.com/sbt/sbt-release/issues/210#issuecomment-348210828)
+- [auto deployment github pages](https://gist.github.com/domenic/ec8b0fc8ab45f39403dd) (a lot of good inspiration!)
+- [unshallow a singlebranch git clone](https://stackoverflow.com/questions/1778088/how-to-clone-a-single-branch-in-git)
+- [travis encrypt multiple files](https://docs.travis-ci.com/user/encrypting-files/#encrypting-multiple-files)
+
 
 ### Create Release Notes
 
-Use https://github.com/skywinder/github-changelog-generator
+Use https://github.com/skywinder/github-changelog-generator . This is part of the automated release process.
